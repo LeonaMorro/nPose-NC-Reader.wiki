@@ -1,0 +1,1 @@
+Information applies to nPose NC Reader V0.10 +
